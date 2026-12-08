@@ -1,0 +1,15 @@
+# Raw game files and extracted string tables (regenerate with the steps in README)
+raw/
+strings/
+
+# Build output
+extractor/bin/
+extractor/obj/
+
+# Scratch / caches
+drops/cache/
+__pycache__/
+node_modules/
+*.log
+
+extension_backup_v1.1/

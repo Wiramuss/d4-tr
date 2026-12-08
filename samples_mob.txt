@@ -1,0 +1,55 @@
+Chest armor
+Ring 1
+Aspect of Heavenly Strength
+Aspect of Arcane Ward
+Mage-Lord's Aspect
+Aspect of Shredding Blades
+Prodigy's Aspect
+Storm Splitter's Aspect
+Aspect of Splintering Energy
+Static Field Blizzard
+Blaze Teleport
+Hydra: Frigid Hydra
+Flame Shield: Overpower
+Teleport: Blaze
+Barrier Frozen Orb
+Mastery
+Mana Cost: 40
+Call forth a frigid blizzard that deals 3585% Frostbite damage and continually Chills enemies for 100% over 4 seconds.
+Summon a fiery serpent that continuously pulls enemies towards the center, deals 21% damage and Burns enemies for 85% damage over 4 seconds, stacking up to 4 times.
+Summon a 3-headed Hydra for 10.0 seconds. Each head spits fire at enemies, dealing 35% damage.
+You may have up to 1 Hydras active at a time.
+A Barrier of ice forms around you for 4 seconds, absorbing 77% of your Maximum Life in damage.
+Transform into lightning and surge to the target location, dealing 35% damage around you upon arrival.
+Engulf yourself in flames for 1.0 seconds, becoming Immune and dealing 80% Burning damage over 4 seconds to surrounding enemies.
+Your Damage Over Time effects cause slain enemies to explode in a Fireball that deals 40% of its damage.
+Casting a Skill has a 30% chance to launch a Frozen Orb at a Nearby enemy.
+Conjuration damage makes enemies Vulnerable for 4 seconds. You deal [15.0 - 20.0]%[x] increased damage to Vulnerable enemies.
+Dealing Shock damage to Close enemies grants [30 - 45]% Damage Reduction for 6 seconds.
+While wielding a Two-Handed Weapon, gain [20 - 30]% Damage Reduction.
+Cir. Cast 5 Skills then become exhausted for 3 seconds.
+Qua. Gain 10% Movement Speed for 5 seconds, up to 50%.
+Your Shock Skills deal [120.0 - 180.0]%[x] increased damage, but this bonus is reduced by 10% per subsequent hit.
+Using a Cooldown grants you [20 - 30] Mana Regeneration for 4 seconds.
+Your kills absorb a soul for 10 seconds. Each soul increases your damage by 2.5%[x] but increases your damage taken by 1%. This effect stacks up to 200 times, but does not refresh. 50[+] All Stats
+Skills deal up to [40 - 60]%[x] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.
+Deal [40 - 60]%[x] increased damage while you have a Barrier active.
+You deal 50%[x] increased damage, but lose 100% Critical Strike Chance. 625[+] Resistance to All Elements
+Your non-Channeled Shock Skills deal [30 - 45]%[x] increased damage and have a 15% chance to trigger themselves on Cast.
+You gain 100% increased Gold Drop Rate, Crafting Material Drop Rate, and 25% Bonus Experience, but you are always Weakened and Vulnerable. 4375[+] Cold Resistance
+Your Mastery Skills grant [20 - 30]% Damage Reduction while their effects are active.
+Neo. Avoid health damage while fighting for 2 seconds.
+Mot. Gain 1 shadow, from the Rogue's Dark Shroud Skill, reducing damage taken per shadow.
+x32% Lightning Damage Multiplier
+◆Vulnerable Damage Multiplier
++25%[+] Gold Find
+Mobility: Movement Speed (Natural Motion)
+Offensive: Damage Over Time (Worldly Finesse)
+Sorcerer · Utility
+Practiced Technique (3/3)
+Mlor of Practiced Technique
+Raheir takes a protective position, redirecting 90% of the damage that would be dealt to surrounding allies to himself for 5 seconds.
+Bastion's initial cast also grants surrounding allies Unstoppable for 1.0 seconds.
+Tree of Whispers
+Nightmare Dungeons
+Lair Bosses

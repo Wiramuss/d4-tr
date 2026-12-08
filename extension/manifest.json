@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Diablo 4 Yapıları Türkçe",
+  "description": "d4builds.gg ve mobalytics.gg Diablo 4 sayfalarını Diablo IV'ün oyun içi Türkçe adlarıyla gösterir.",
+  "version": "1.2.0",
+  "content_scripts": [
+    {
+      "matches": ["https://d4builds.gg/*", "https://mobalytics.gg/*"],
+      "js": ["translate.js", "content.js", "drops.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["data/*.json"], "matches": ["https://d4builds.gg/*", "https://mobalytics.gg/*"] }
+  ]
+}

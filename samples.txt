@@ -1,0 +1,45 @@
+Hydra Sorcerer Leveling Build - Diablo 4
+Healing Potions grant x [20 - 30%] Movement Speed for 8 seconds. Every 80 meters you travel refills a Healing Potion.
+Summon a fiery serpent that deals [54%] damage and Burns enemies for [217%] damage over 4 seconds, stacking up to 4 times.
+Inferno continuously pulls enemies towards the center.
+Inferno deals 20% increased damage.
+Inferno's Cooldown is reduced to 12 seconds, but it now also costs 30 Mana.
+Inferno's Burning duration is increased to 8 seconds. Enemies killed by Inferno explode, dealing [270%] damage.
+Casting a Conjuration Skill grants you x [15 - 30%] Damage Reduction for 5 seconds.
+You gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.
+Skills deal up to x [40 - 60%] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.
+Basic Skills grant [20 - 30%] Damage Reduction for 4 seconds.
+While channeling a Skill, all damage is increased by x [50 - 70%].
+Lucky Hit: Conjuration damage has up to a 15% chance to increase its damage by [5 - 6.5%] and Lucky Hit Chance by +2.5% for 8 seconds, stacking up to 10 times.
+Deal x [40 - 60%] increased damage while you have a Barrier active.
+While standing still, deal up to x [50 - 75%] increased damage.
+Passive: Subo reveals all enemies and materials in the area.
+Active: Subo calls out an enemy target, marking them for 10 seconds. Killing a marked enemy restores 50 of your Primary Resource and reduces Subo's Seeker Cooldown by 10 seconds.
+Subo places a concussive trap that arms after 0.8 seconds. When an enemy moves within range, it explodes for 80% Physical damage and Stuns enemies for 2 seconds.
+Subo fires a toughened arrow at an enemy, dealing 80% Physical damage with a 30% chance to Stun for 1 second.
+Subo launches 5 bolts at an enemy, each dealing 30% Physical damage. The final bolt explodes, Slowing enemies by 50% for 2 seconds.
+Subo's Heavy Shot now pierces through enemies.
+Direct damage to an Elite grants you +20% Movement Speed for 2 seconds.
+Subo scatters 3 explosive traps that each arm after 1 second. When an enemy moves within range of one, it explodes for 300% Physical damage and Knocks Down enemies for 1.5 seconds.
+Additional Hits Spark
+Healthy Damage Bonus Incinerate
+Bathed in Flame Hydra
+Cooldown Reduction Inferno
+Ice Armor
+Wire TrapRank 1
+Mercenary Core
+Piercing Arrows
+Share a Drink
+Tree of Plenty
+Wisdom of Whispers
+Grim Retribution
+Colossal Foe
+Starting Board
+Codex • Sorcerer
+Helm, Chest, Pants, Shield, Amulet (+50%)
+Horadric Affix
+Seal & Charms
+Tempering
+Transfigure
+Physical Damage
+Cooldown: 20 seconds

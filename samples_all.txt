@@ -1,0 +1,357 @@
+Hydra Sorcerer Leveling Build - Diablo 4
+Healing Potions grant x [20 - 30%] Movement Speed for 8 seconds. Every 80 meters you travel refills a Healing Potion.
+Summon a fiery serpent that deals [54%] damage and Burns enemies for [217%] damage over 4 seconds, stacking up to 4 times.
+Inferno continuously pulls enemies towards the center.
+Inferno deals 20% increased damage.
+Inferno's Cooldown is reduced to 12 seconds, but it now also costs 30 Mana.
+Inferno's Burning duration is increased to 8 seconds. Enemies killed by Inferno explode, dealing [270%] damage.
+Casting a Conjuration Skill grants you x [15 - 30%] Damage Reduction for 5 seconds.
+You gain + [100 - 150%] Total Armor, but your Evade has 100% increased Cooldown.
+Skills deal up to x [40 - 60%] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.
+Basic Skills grant [20 - 30%] Damage Reduction for 4 seconds.
+While channeling a Skill, all damage is increased by x [50 - 70%].
+Lucky Hit: Conjuration damage has up to a 15% chance to increase its damage by [5 - 6.5%] and Lucky Hit Chance by +2.5% for 8 seconds, stacking up to 10 times.
+Deal x [40 - 60%] increased damage while you have a Barrier active.
+While standing still, deal up to x [50 - 75%] increased damage.
+Passive: Subo reveals all enemies and materials in the area.
+Active: Subo calls out an enemy target, marking them for 10 seconds. Killing a marked enemy restores 50 of your Primary Resource and reduces Subo's Seeker Cooldown by 10 seconds.
+Subo places a concussive trap that arms after 0.8 seconds. When an enemy moves within range, it explodes for 80% Physical damage and Stuns enemies for 2 seconds.
+Subo fires a toughened arrow at an enemy, dealing 80% Physical damage with a 30% chance to Stun for 1 second.
+Subo launches 5 bolts at an enemy, each dealing 30% Physical damage. The final bolt explodes, Slowing enemies by 50% for 2 seconds.
+Subo's Heavy Shot now pierces through enemies.
+Direct damage to an Elite grants you +20% Movement Speed for 2 seconds.
+Subo scatters 3 explosive traps that each arm after 1 second. When an enemy moves within range of one, it explodes for 300% Physical damage and Knocks Down enemies for 1.5 seconds.
+Additional Hits Spark
+Healthy Damage Bonus Incinerate
+Bathed in Flame Hydra
+Cooldown Reduction Inferno
+Ice Armor
+Wire TrapRank 1
+Mercenary Core
+Piercing Arrows
+Share a Drink
+Tree of Plenty
+Wisdom of Whispers
+Grim Retribution
+Colossal Foe
+Starting Board
+Codex • Sorcerer
+Helm, Chest, Pants, Shield, Amulet (+50%)
+Horadric Affix
+Seal & Charms
+Tempering
+Transfigure
+Physical Damage
+Cooldown: 20 seconds
+Chest armor
+Ring 1
+Aspect of Heavenly Strength
+Aspect of Arcane Ward
+Mage-Lord's Aspect
+Aspect of Shredding Blades
+Prodigy's Aspect
+Storm Splitter's Aspect
+Aspect of Splintering Energy
+Static Field Blizzard
+Blaze Teleport
+Hydra: Frigid Hydra
+Flame Shield: Overpower
+Teleport: Blaze
+Barrier Frozen Orb
+Mastery
+Mana Cost: 40
+Call forth a frigid blizzard that deals 3585% Frostbite damage and continually Chills enemies for 100% over 4 seconds.
+Summon a fiery serpent that continuously pulls enemies towards the center, deals 21% damage and Burns enemies for 85% damage over 4 seconds, stacking up to 4 times.
+Summon a 3-headed Hydra for 10.0 seconds. Each head spits fire at enemies, dealing 35% damage.
+You may have up to 1 Hydras active at a time.
+A Barrier of ice forms around you for 4 seconds, absorbing 77% of your Maximum Life in damage.
+Transform into lightning and surge to the target location, dealing 35% damage around you upon arrival.
+Engulf yourself in flames for 1.0 seconds, becoming Immune and dealing 80% Burning damage over 4 seconds to surrounding enemies.
+Your Damage Over Time effects cause slain enemies to explode in a Fireball that deals 40% of its damage.
+Casting a Skill has a 30% chance to launch a Frozen Orb at a Nearby enemy.
+Conjuration damage makes enemies Vulnerable for 4 seconds. You deal [15.0 - 20.0]%[x] increased damage to Vulnerable enemies.
+Dealing Shock damage to Close enemies grants [30 - 45]% Damage Reduction for 6 seconds.
+While wielding a Two-Handed Weapon, gain [20 - 30]% Damage Reduction.
+Cir. Cast 5 Skills then become exhausted for 3 seconds.
+Qua. Gain 10% Movement Speed for 5 seconds, up to 50%.
+Your Shock Skills deal [120.0 - 180.0]%[x] increased damage, but this bonus is reduced by 10% per subsequent hit.
+Using a Cooldown grants you [20 - 30] Mana Regeneration for 4 seconds.
+Your kills absorb a soul for 10 seconds. Each soul increases your damage by 2.5%[x] but increases your damage taken by 1%. This effect stacks up to 200 times, but does not refresh. 50[+] All Stats
+Skills deal up to [40 - 60]%[x] increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.
+Deal [40 - 60]%[x] increased damage while you have a Barrier active.
+You deal 50%[x] increased damage, but lose 100% Critical Strike Chance. 625[+] Resistance to All Elements
+Your non-Channeled Shock Skills deal [30 - 45]%[x] increased damage and have a 15% chance to trigger themselves on Cast.
+You gain 100% increased Gold Drop Rate, Crafting Material Drop Rate, and 25% Bonus Experience, but you are always Weakened and Vulnerable. 4375[+] Cold Resistance
+Your Mastery Skills grant [20 - 30]% Damage Reduction while their effects are active.
+Neo. Avoid health damage while fighting for 2 seconds.
+Mot. Gain 1 shadow, from the Rogue's Dark Shroud Skill, reducing damage taken per shadow.
+x32% Lightning Damage Multiplier
+◆Vulnerable Damage Multiplier
++25%[+] Gold Find
+Mobility: Movement Speed (Natural Motion)
+Offensive: Damage Over Time (Worldly Finesse)
+Sorcerer · Utility
+Practiced Technique (3/3)
+Mlor of Practiced Technique
+Raheir takes a protective position, redirecting 90% of the damage that would be dealt to surrounding allies to himself for 5 seconds.
+Bastion's initial cast also grants surrounding allies Unstoppable for 1.0 seconds.
+Tree of Whispers
+Nightmare Dungeons
+Lair Bosses
+Import and track your S16 builds in-game with our new Overlay
+Reviews, Previews, & More
+Get Plus
+Home
+Profile
+Guides
+Loot Filters
+News
+Collapse
+Builds
+Leap Druid - By NeverMind®
+Season 16
+End Game
+Pushing
+The Tower
+Speed Farm
+Melee
+Beginner Friendly
+Verified
+Featured
+By
+Follow
+Updated on
+Dec 7, 2026
+Track Build
+Track
+255 Favorites
+Focus Mode
+Share
+Build Overview
+Tower 143
+Tower 150 clear
+Trample: Brunt Force
+Ifeh's Dire Totem
+Final Patch Notes – Massive Buffs Compared to PTR
+Song of the Old Mountain
+Explosion Damage:
+Base Damage:
+Increased from 75% to 150%.
+Fossilize:
+Fossilize Damage Bonus:
+Increased from 15% to 20% per stack.
+Petrify Duration:
+You MUST cast
+at least
+once every 5 seconds
+Follow NeverMind for More Druid Content!
+– Watch the Gameplay
+– Join Me Live
+– Join the Druid Community
+Strengths and Weaknesses
+Trample Cooldown Penalty
+Gear Requirement
+Build Variants
+Temu Leap Druid
+Standard - Tower 145+
+Endgame - Tower 150
+Push - 150 Max DPS - Not Recommended
+Trample: Spirit
+Important Notes:
+Insatiable Fury
+Disclaimer:
+Standard Setup
+Equipment
+New
+Helm
+Aspect of Debilitating Toxins
+Gloves
+Aspect of the Changeling's Debt
+Pants
+Snowveiled Aspect
+Boots
+Aspect of Anger Management
+Amulet
+Crushing Aspect
+Envenomed Aspect
+Ring 2
+Conceited Aspect
+Weapon
+Archdruid's Aspect
+Offhand
+Primary
+Secondary
+Spirit Boons
+Deer
+Eagle
+Wolf
+Snake
+Equipment Priority
+Expand Priority
+Required Gear & Build Transition
+Fortify
+Vulnerability
+Poisoning
+Talisman
+Seal
+Unique Charm
+Fists of Fate
+Mlor of the Red Wolf Moon
+Set Charm
+Fer of the Old Mountain
+Phoba of the Old Mountain
+Talisman Priority
+Please keep in mind:
+Rush of the Red Wolf Moon
+Best-in-Slot Charms:
+Resistances
+NOTE:
+Skill Tree
+Available
+Spent
+Leveling Path
+Lightning Storm: Hero of the Storm
+Elemental Surge
+Ravens
+Skill Points
+Earthen Bulwark
+Debilitating Roar
+Grizzly Rage
+Paragon Board
+Str
+Int
+Dex
+Will
+Mercenaries
+Hired Mercenary
+Raheir
+Reinforcement
+Aldkin
+Skill
+Opportunity
+Raheir is the best Mercenary
+Critical Strike Damage path
+Raheir as your Reinforcement
+Frequently Asked Questions
+Sources of Unhindered, Overpower, Fortify & Resolve:
+Earthen Bulwark: Fortify and Healing
+Earthen Bulwark: Overpower
+Blood Howl: Unstoppable
+Grizzly Rage: Resolve
+Malefic Crescent
+Temerity
+Breakpoints, Masterworking & Toughness
+Critical Strike Chance
+Masterworking Priorities
+1h Axe
+Gloves or Amulet:
+Rings and all remaining gear:
+Toughness & Survivability
+Gear Variations & Potential Issues
+Resource Management
+Crown of Lucion
+Wariness
+Gift of the Stag
+Grizzly Rage Cooldown Reduction
+Inner Beast
+Calm Before the Storm
+Iron Feather
+Masochistic
+Gameplay Loop
+Cyclone Armor
+Rotation Summary
+Boon Adjustments
+Scythe Talons
+Lightning Storm – Hurricane (HOTS)
+Blood Howl
+Changelog
+Comments
+Share your thoughts...Type @ to try game data
+1000 characters remaining
+Comment
+Top
+Newest
+Oldest
+31min ago
+1d ago
+Reply
+Author
+View 1 reply
+Show more comments
+Video
+Table of Contents
+Back to top
+Featured Builds
+Dec 8, 2026
+Dance of Knives Rogue Endgame Build Guide
+View All
+Become a Creator
+Want to earn rewards by sharing your builds with your community?
+Join Creator Program
+To pick up a draggable item, press the space bar. While dragging, use the arrow keys to move the item. Press space again to drop the item in its new position, or press escape to cancel.
+Advertisement
+Whirlwind Barbarian Endgame Build Guide - Diablo 4 · D4 Builds
+Meta Builds
+Tier List
+Build Planner
+Leveling Guide
+Unique Loot Tables
+Interactive Map
+Gear & Skills
+Notes
+Strength
+Fury Regeneration
+Maximum Resource
+Bludgeoning Weapon
+Slashing Weapon
+Search skills...
+Points:
+Remaining:
+Glyph Radius Stats
+Requirements (within radius):
+Awards Paragon Point
+Unlocks at level
+Choose Your Class
+Level 1-70
+Level 70+
+2. Change difficulty to Penitent if you haven't done so already.
+6. Clear The Pit up to Level 10 to unlock Torment 1 difficulty.
+Off-Meta Builds
+Past Season Builds
+General Uniques
+Dropped By:
+All Bosses
+Click icons to mark as found
+You don't have any builds yet!
+Copy Paragon
+Create Build
+Rename Variant
+Dual-Wield Weapon 1
+Primary Core Stat
+Video Showcase
+World Bosses
+Beast in Ice
+Diablo 4 Duriel
+Ranks to Vine Creeper
+Ranks to Shadow Imbue
++1 Set count to
+Gain +6 Ranks to all Skills.
+Gain +1 to Skills for 10 seconds.
+Spend 5% of your Maximum Resource.
+Holy Bolt now deals x20% increased damage.
+Skills that Critical Strike generate 3 Fury.
+Gain 4% increased damage per Overpower stack.
+Damage Reduction per Companion
+Hammerdin Leveling (S16)
+Rain of Arrows RoA Rogue (S16)
+Requires: 2 Offering (Overflow: Increased size)
+Maximum Ferocity is increased by 2.
+Pulls
+Stuns
+Heals
+Minions
+Cooldowns
+Blood Orbs
+4d ago
+2.6 K Favorites
+Navigated to Tier List
