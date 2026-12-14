@@ -32,16 +32,18 @@ jobs:
         run: gh release upload "$TAG" dist/*.zip dist/SHA256SUMS.txt --clobber
       - name: VirusTotal scan
         if: ${{ env.VT_API_KEY != '' }}
-        # Re-uploading an identical file makes VT answer 409; never fail the release for that.
-        continue-on-error: true
-        uses: crazy-max/ghaction-virustotal@v4
-        with:
-          vt_api_key: ${{ secrets.VT_API_KEY }}
-          update_release_body: false
-          request_rate: 4
-          github_token: ${{ github.token }}
-          files: |
-            dist/*.zip
+        shell: pwsh
+        run: |
+          # Uploads each zip unless VirusTotal already knows this exact hash.
+          $hdr = @{ 'x-apikey' = $env:VT_API_KEY }
+          foreach ($f in (Get-ChildItem dist/*.zip | ForEach-Object FullName)) {
+            $h = (Get-FileHash $f -Algorithm SHA256).Hash.ToLower()
+            try { Invoke-RestMethod "https://www.virustotal.com/api/v3/files/$h" -Headers $hdr | Out-Null; Write-Host "$f already on VirusTotal ($h)"; continue } catch { }
+            $url = (Invoke-RestMethod 'https://www.virustotal.com/api/v3/files/upload_url' -Headers $hdr).data
+            curl -s --fail -X POST $url -H "x-apikey: $env:VT_API_KEY" -F "file=@$f" | Out-Host
+            if ($LASTEXITCODE -ne 0) { throw "VirusTotal upload failed for $f" }
+            Write-Host "$f submitted to VirusTotal ($h)"
+          }
       - name: Write VirusTotal links into release notes
         if: ${{ env.VT_API_KEY != '' }}
         shell: pwsh
