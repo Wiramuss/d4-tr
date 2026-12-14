@@ -1,0 +1,19 @@
+name: Hata bildirimi
+description: Eklenti çalışmıyor ya da sayfa bozuluyor
+labels: ["hata"]
+body:
+  - type: input
+    id: url
+    attributes: { label: Sayfa adresi }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: "Ne oldu? Ne bekliyordun?", description: "Adımlar ve ekran görüntüsü ekle." }
+    validations: { required: true }
+  - type: input
+    id: browser
+    attributes: { label: Tarayıcı ve sürümü, placeholder: "Brave 1.xx / Chrome xx" }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Eklenti sürümü, placeholder: "1.2.0" }

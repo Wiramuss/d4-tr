@@ -1,0 +1,62 @@
+name: Release assets
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag (e.g. v1.2.0)
+        required: true
+permissions:
+  contents: write
+env:
+  TAG: ${{ github.event.release.tag_name || inputs.tag }}
+jobs:
+  assets:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VT_API_KEY: ${{ secrets.VT_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.TAG }}" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build zip and checksums
+        run: |
+          node scripts/package.js
+          cd dist
+          sha256sum *.zip > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+      - name: Upload to release
+        run: gh release upload "$TAG" dist/*.zip dist/SHA256SUMS.txt --clobber
+      - name: VirusTotal scan
+        if: ${{ env.VT_API_KEY != '' }}
+        # Re-uploading an identical file makes VT answer 409; never fail the release for that.
+        continue-on-error: true
+        uses: crazy-max/ghaction-virustotal@v4
+        with:
+          vt_api_key: ${{ secrets.VT_API_KEY }}
+          update_release_body: false
+          request_rate: 4
+          github_token: ${{ github.token }}
+          files: |
+            dist/*.zip
+      - name: Write VirusTotal links into release notes
+        if: ${{ env.VT_API_KEY != '' }}
+        shell: pwsh
+        run: |
+          $rows = Get-ChildItem dist/*.zip | ForEach-Object {
+            $h = (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower()
+            "| $($_.Name) | [VirusTotal raporu](https://www.virustotal.com/gui/file/$h/detection) | ``$h`` |"
+          }
+          $block = "<!-- vt-scan:start -->`n### VirusTotal`n`n| Dosya / File | Rapor / Report | SHA-256 |`n|---|---|---|`n" + ($rows -join "`n") + "`n<!-- vt-scan:end -->"
+          $body = gh release view $env:TAG --json body --jq .body
+          if ($null -eq $body) { $body = "" }
+          $body = [regex]::Replace($body, '(?s)\r?\n*<!-- vt-scan:start -->.*?<!-- vt-scan:end -->', '')
+          $notes = $body.TrimEnd() + "`n`n" + $block + "`n"
+          Set-Content -Path notes.md -Value $notes -Encoding utf8NoBOM
+          gh release edit $env:TAG --notes-file notes.md
+      - name: VirusTotal skipped
+        if: ${{ env.VT_API_KEY == '' }}
+        run: echo "VT_API_KEY secret is empty; skipping VirusTotal scan."

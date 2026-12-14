@@ -13,3 +13,6 @@ node_modules/
 *.log
 
 extension_backup_v1.1/
+
+# Packaging output
+dist/
